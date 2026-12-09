@@ -1,0 +1,418 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Properties — The Aurelia Estates</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="856e9b3c6eccd129===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'deep-forest-green': '#173D32',
+        'emerald-green': '#285344',
+        'muted-gold': '#C5A46D',
+        'warm-ivory': '#F7F5EF',
+        'charcoal': '#252A27',
+        'primary': '#173D32',
+        'on-primary': '#F7F5EF',
+        'secondary': '#285344',
+        'on-secondary': '#F7F5EF',
+        'accent': '#C5A46D',
+        'on-accent': '#173D32',
+        'accent-hover': '#B3915A',
+        'surface': '#F7F5EF',
+        'on-surface': '#252A27',
+        'surface-container-low': '#FBF9F5',
+        'surface-container': '#EBE7DD',
+        'on-surface-variant': '#4A524D',
+        'ivory-muted': '#D6E6DE',
+        'outline': '#D4CEC1',
+        'outline-variant': '#E2DDD2',
+        'error': '#BA1A1A',
+        'on-error': '#FFFFFF',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section-sm': '48px',
+        'section-lg': '80px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Crimson Pro"', 'sans-serif'],
+        'headline': ['"Crimson Pro"', 'sans-serif'],
+        'title': ['"Lato"', 'sans-serif'],
+        'body': ['"Lato"', 'sans-serif'],
+        'label': ['"Lato"', 'sans-serif'],
+        'mono': ['"Spline Sans Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['56px', { lineHeight: '62px', letterSpacing: '-0.5px', fontWeight: '500' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.25px', fontWeight: '500' }],
+        'display-md': ['44px', { lineHeight: '50px', letterSpacing: '-0.25px', fontWeight: '500' }],
+        'display-md-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '500' }],
+        'headline-lg': ['36px', { lineHeight: '42px', letterSpacing: '-0.2px', fontWeight: '500' }],
+        'headline-lg-mobile': ['26px', { lineHeight: '32px', letterSpacing: '-0.1px', fontWeight: '500' }],
+        'headline-md': ['28px', { lineHeight: '34px', letterSpacing: '0px', fontWeight: '500' }],
+        'headline-sm': ['22px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '26px', letterSpacing: '0.1px', fontWeight: '700' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0.15px', fontWeight: '700' }],
+        'body-lg': ['17px', { lineHeight: '28px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'body-md': ['15px', { lineHeight: '24px', letterSpacing: '0.15px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '20px', letterSpacing: '0.2px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.6px', fontWeight: '700' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.8px', fontWeight: '700' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '1.0px', fontWeight: '700' }],
+        'mono-md': ['13px', { lineHeight: '18px', letterSpacing: '0.4px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '180ms',
+        'card-hover': '300ms',
+        'surface-enter': '350ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'card-hover': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'cubic-bezier(0.25, 0.1, 0.25, 1)',
+        'card-hover': 'cubic-bezier(0.22, 1, 0.36, 1)',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Crimson+Pro:ital,wght@0,400;0,500;0,600;0,700;1,400&amp;family=Lato:wght@300;400;700&amp;family=Spline+Sans+Mono:wght@400;500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased">
+  <div class="min-h-screen flex flex-col">
+
+    <!-- Shared Header -->
+    <header class="sticky top-0 z-40 bg-deep-forest-green text-warm-ivory border-b border-muted-gold/25">
+      <div class="max-w-7xl mx-auto px-gutter-md md:px-gutter-xl h-20 flex items-center justify-between gap-gutter-lg">
+        <a href="../home/HomePage.html" class="flex items-center gap-gutter-sm group focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-muted-gold rounded">
+          <span class="w-2.5 h-2.5 rotate-45 bg-muted-gold inline-block shrink-0" aria-hidden="true"></span>
+          <span class="font-headline text-title-lg tracking-wider uppercase text-warm-ivory" data-design-text-token="title-lg">The Aurelia Estates</span>
+        </a>
+
+        <nav aria-label="Primary Navigation" class="hidden md:flex items-center gap-gutter-xl">
+          <a href="../home/HomePage.html" class="font-label text-label-lg text-ivory-muted hover:text-warm-ivory pb-1 transition-colors duration-state-change ease-state-change" data-design-text-token="label-lg">Home</a>
+          <a href="../properties/PropertiesPage.html" class="font-label text-label-lg text-warm-ivory border-b-2 border-muted-gold pb-1 transition-colors duration-state-change ease-state-change" data-design-text-token="label-lg">Properties</a>
+          <a href="../about/AboutPage.html" class="font-label text-label-lg text-ivory-muted hover:text-warm-ivory pb-1 transition-colors duration-state-change ease-state-change" data-design-text-token="label-lg">About</a>
+          <a href="../services/ServicesPage.html" class="font-label text-label-lg text-ivory-muted hover:text-warm-ivory pb-1 transition-colors duration-state-change ease-state-change" data-design-text-token="label-lg">Services</a>
+          <a href="../contact/ContactPage.html" class="font-label text-label-lg text-ivory-muted hover:text-warm-ivory pb-1 transition-colors duration-state-change ease-state-change" data-design-text-token="label-lg">Contact</a>
+        </nav>
+
+        <div class="flex items-center gap-gutter-md">
+          <a href="../contact/ContactPage.html" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="hidden md:inline-flex items-center justify-center px-5 py-2.5 rounded bg-muted-gold text-deep-forest-green font-label text-label-lg hover:bg-accent-hover transition-colors duration-state-change ease-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-warm-ivory">
+            <span data-design-text-token="label-lg">Private Consultation</span>
+          </a>
+          <button type="button" id="mobile-menu-btn" aria-label="Toggle navigation menu" aria-expanded="false" class="md:hidden inline-flex items-center justify-center w-10 h-10 rounded border border-muted-gold/40 text-warm-ivory hover:bg-emerald-green transition-colors duration-state-change ease-state-change">
+            <span class="material-symbols-outlined text-[22px]" aria-hidden="true">menu</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- Mobile Drawer -->
+      <div id="mobile-menu" class="hidden md:hidden bg-emerald-green border-t border-muted-gold/25 px-gutter-md py-gutter-lg">
+        <nav class="flex flex-col gap-gutter-md" aria-label="Mobile Navigation">
+          <a href="../home/HomePage.html" class="font-label text-label-lg text-ivory-muted hover:text-warm-ivory" data-design-text-token="label-lg">Home</a>
+          <a href="../properties/PropertiesPage.html" class="font-label text-label-lg text-warm-ivory" data-design-text-token="label-lg">Properties</a>
+          <a href="../about/AboutPage.html" class="font-label text-label-lg text-ivory-muted hover:text-warm-ivory" data-design-text-token="label-lg">About</a>
+          <a href="../services/ServicesPage.html" class="font-label text-label-lg text-ivory-muted hover:text-warm-ivory" data-design-text-token="label-lg">Services</a>
+          <a href="../contact/ContactPage.html" class="font-label text-label-lg text-ivory-muted hover:text-warm-ivory" data-design-text-token="label-lg">Contact</a>
+          <a href="../contact/ContactPage.html" class="mt-gutter-sm inline-flex items-center justify-center px-5 py-3 rounded bg-muted-gold text-deep-forest-green font-label text-label-lg" data-design-text-token="label-lg">Private Consultation</a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="flex-1">
+
+      <!-- Editorial Page Header -->
+      <section class="bg-deep-forest-green text-warm-ivory py-section-sm border-b border-muted-gold/25">
+        <div class="max-w-7xl mx-auto px-gutter-md md:px-gutter-xl flex flex-col gap-gutter-sm">
+          <span class="font-label text-label-md text-ivory-muted uppercase" data-design-text-token="label-md">Residential Collection</span>
+          <h1 class="font-headline text-display-md-mobile md:text-display-md text-warm-ivory text-balance" data-design-text-token="display-md">Curated Luxury Residences</h1>
+          <p class="font-body text-body-lg text-ivory-muted max-w-2xl text-pretty" data-design-text-token="body-lg">
+            Six architecturally distinct homes currently represented by our London, Zurich, and Milan private desks.
+          </p>
+        </div>
+      </section>
+
+      <!-- Property Filters -->
+      <section class="bg-surface-container-low border-b border-outline py-gutter-lg">
+        <div class="max-w-7xl mx-auto px-gutter-md md:px-gutter-xl flex flex-col lg:flex-row lg:items-center justify-between gap-gutter-lg">
+          <div class="flex flex-wrap items-center gap-gutter-sm" role="group" aria-label="Filter by residence type">
+            <button type="button" data-filter="all" class="filter-pill px-4 py-2 rounded-full bg-deep-forest-green text-warm-ivory font-label text-label-md transition-colors duration-state-change ease-state-change">All Residences</button>
+            <button type="button" data-filter="villa" class="filter-pill px-4 py-2 rounded-full bg-surface-container text-on-surface font-label text-label-md hover:bg-emerald-green hover:text-warm-ivory transition-colors duration-state-change ease-state-change">Villas</button>
+            <button type="button" data-filter="penthouse" class="filter-pill px-4 py-2 rounded-full bg-surface-container text-on-surface font-label text-label-md hover:bg-emerald-green hover:text-warm-ivory transition-colors duration-state-change ease-state-change">Penthouses</button>
+            <button type="button" data-filter="townhouse" class="filter-pill px-4 py-2 rounded-full bg-surface-container text-on-surface font-label text-label-md hover:bg-emerald-green hover:text-warm-ivory transition-colors duration-state-change ease-state-change">Townhouses</button>
+            <button type="button" data-filter="chalet" class="filter-pill px-4 py-2 rounded-full bg-surface-container text-on-surface font-label text-label-md hover:bg-emerald-green hover:text-warm-ivory transition-colors duration-state-change ease-state-change">Alpine Chalets</button>
+          </div>
+
+          <div class="flex flex-wrap items-center gap-gutter-md">
+            <label class="flex items-center gap-gutter-xs">
+              <span class="font-label text-label-md text-on-surface-variant" data-design-text-token="label-md">Region</span>
+              <select id="region-filter" class="rounded bg-surface border border-outline px-3 py-2 font-body text-body-sm text-on-surface focus:border-deep-forest-green focus:ring-1 focus:ring-deep-forest-green">
+                <option value="all">All Regions</option>
+                <option value="italy">Italy</option>
+                <option value="uk">United Kingdom</option>
+                <option value="spain">Spain</option>
+                <option value="switzerland">Switzerland</option>
+              </select>
+            </label>
+            <span id="results-count" class="font-mono text-mono-md text-on-surface-variant tabular-nums" data-design-text-token="mono-md">6 Residences</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- Property Listing Grid -->
+      <section class="bg-surface py-section-lg">
+        <div class="max-w-7xl mx-auto px-gutter-md md:px-gutter-xl">
+          <div id="property-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-gutter-xl items-stretch">
+
+            <!-- Listing 1 -->
+            <a href="../property-details/PropertyDetailsPage.html" data-type="villa" data-region="italy" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="property-card group h-full bg-deep-forest-green text-warm-ivory rounded-lg overflow-hidden shadow-lg border border-muted-gold/25 flex flex-col hover:-translate-y-0.5 hover:border-muted-gold/60 transition-all duration-card-hover ease-card-hover">
+              <div class="relative overflow-hidden aspect-[4/3] bg-emerald-green">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrB-YhjZXCHDyqEJD9gaPav-GN2lqtLNUzT0pr_3a8MqpOlKhkGdFFfJEvexK9otTzKn64a6Qs8faOemCysfK8p4zOVUMIG37HCJ3EQ69tbQ3LYsy_v3U_vlCyvs4fQ1sZD6o3b84M0uHTn61qJhTdaRQ2Y1KVrjaR8oG-QLOBf1qAdr-nSpHHFBJrcvLKUAZIaldLLHnhINEjL_UBbmN_DsNeZifthFXdHfE1VDDfAInEgsVlUCHyNc" alt="Villa Torno in Lake Como" class="w-full h-full object-cover group-hover:scale-[1.03] transition-transform duration-card-hover ease-card-hover" data-stitch-original-src="d925a3178ac48019===../../images/villa_lake_como.jpg">
+                <span class="absolute top-gutter-md left-gutter-md bg-muted-gold text-deep-forest-green px-3 py-1 rounded-full font-label text-label-sm uppercase" data-design-text-token="label-sm">Exclusive Mandate</span>
+              </div>
+              <div class="p-gutter-lg flex flex-col gap-gutter-md flex-1 justify-between">
+                <header class="flex flex-col gap-gutter-xs">
+                  <span class="font-label text-label-md text-ivory-muted uppercase" data-design-text-token="label-md">Lake Como, Italy</span>
+                  <h2 class="font-headline text-headline-sm text-warm-ivory" data-design-text-token="headline-sm">Villa Torno</h2>
+                  <p class="font-body text-body-sm text-ivory-muted text-pretty" data-design-text-token="body-sm">Waterfront limestone residence with private deep-water mooring and 820 sq m interior.</p>
+                </header>
+                <div class="flex items-center justify-between pt-gutter-md border-t border-muted-gold/20">
+                  <span class="font-mono text-mono-md text-warm-ivory tabular-nums" data-design-text-token="mono-md">€14,500,000</span>
+                  <span class="font-body text-body-sm text-ivory-muted tabular-nums" data-design-text-token="body-sm">6 Beds · 7 Baths</span>
+                </div>
+              </div>
+            </a>
+
+            <!-- Listing 2 -->
+            <a href="../property-details/PropertyDetailsPage.html" data-type="penthouse" data-region="uk" data-component-id="card-interactive-emerald" data-component-type="card" data-component-variant="interactive" class="property-card group h-full bg-emerald-green text-warm-ivory rounded-lg overflow-hidden shadow-lg border border-muted-gold/25 flex flex-col hover:-translate-y-0.5 hover:border-muted-gold/60 transition-all duration-card-hover ease-card-hover">
+              <div class="relative overflow-hidden aspect-[4/3] bg-deep-forest-green">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrAhpjFY1Jjy9ZBzrplh89xv1uFHXtxIF4RlxlgPvJLl5uExAYukA9mOejXWdifBXoMZkMnr54JbsaGsjI2XRr82faliXSRJHVoKdTaI8jAvZu1biATEHOYgIsDW2xfR8x70qFVX3pqadrGVllUSisEf42ZjukzM9djrwGJuJHQfFGlIXR72vOeA86L3H9cJe97XnoPDa_jeHHMcIUxs-rtJfRk3WOelZM3M7g0wNNTp3tvOHKqn4Ic_q50" alt="The Grosvenor Penthouse in Mayfair" class="w-full h-full object-cover group-hover:scale-[1.03] transition-transform duration-card-hover ease-card-hover" data-stitch-original-src="433d799f46ceeac9===../../images/penthouse_mayfair.jpg">
+                <span class="absolute top-gutter-md left-gutter-md bg-muted-gold text-deep-forest-green px-3 py-1 rounded-full font-label text-label-sm uppercase" data-design-text-token="label-sm">New Listing</span>
+              </div>
+              <div class="p-gutter-lg flex flex-col gap-gutter-md flex-1 justify-between">
+                <header class="flex flex-col gap-gutter-xs">
+                  <span class="font-label text-label-md text-ivory-muted uppercase" data-design-text-token="label-md">Mayfair, London</span>
+                  <h2 class="font-headline text-headline-sm text-warm-ivory" data-design-text-token="headline-sm">The Grosvenor Penthouse</h2>
+                  <p class="font-body text-body-sm text-ivory-muted text-pretty" data-design-text-token="body-sm">Lateral duplex apartment with private lift access, roof terrace, and 540 sq m living space.</p>
+                </header>
+                <div class="flex items-center justify-between pt-gutter-md border-t border-muted-gold/20">
+                  <span class="font-mono text-mono-md text-warm-ivory tabular-nums" data-design-text-token="mono-md">£11,250,000</span>
+                  <span class="font-body text-body-sm text-ivory-muted tabular-nums" data-design-text-token="body-sm">4 Beds · 5 Baths</span>
+                </div>
+              </div>
+            </a>
+
+            <!-- Listing 3 -->
+            <a href="../property-details/PropertyDetailsPage.html" data-type="villa" data-region="spain" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="property-card group h-full bg-deep-forest-green text-warm-ivory rounded-lg overflow-hidden shadow-lg border border-muted-gold/25 flex flex-col hover:-translate-y-0.5 hover:border-muted-gold/60 transition-all duration-card-hover ease-card-hover">
+              <div class="relative overflow-hidden aspect-[4/3] bg-emerald-green">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrDkTS5bRq-hiLJ9BonIoJD7mgw8ZSMP_DXgoAJoM00hvyiHYz3N_RHPmwbKis22wVHyB71R8NnMK-4INvzH3bAnh6giZx10mDNlXal0PtsZgjLkpZtnm4K5W64J8dvb9I1fbtOVc8gaAvswNlpf_FsGeLLePYhH3makWNUIfDMhSGAlBLJl_3-fw5pLm79aRz3EiERzvxmBm4UUTIhALrjGbpsjhKRw51pq5EBi94F4gE9sDU3fm7vDC9E8e4U4JA" alt="Can Soler Residence in Ibiza" class="w-full h-full object-cover group-hover:scale-[1.03] transition-transform duration-card-hover ease-card-hover" data-stitch-original-src="aa8dea238ec3153e===../../images/villa_ibiza_minimalist.jpg">
+                <span class="absolute top-gutter-md left-gutter-md bg-muted-gold text-deep-forest-green px-3 py-1 rounded-full font-label text-label-sm uppercase" data-design-text-token="label-sm">Private Collection</span>
+              </div>
+              <div class="p-gutter-lg flex flex-col gap-gutter-md flex-1 justify-between">
+                <header class="flex flex-col gap-gutter-xs">
+                  <span class="font-label text-label-md text-ivory-muted uppercase" data-design-text-token="label-md">Es Cubells, Ibiza</span>
+                  <h2 class="font-headline text-headline-sm text-warm-ivory" data-design-text-token="headline-sm">Can Soler Residence</h2>
+                  <p class="font-body text-body-sm text-ivory-muted text-pretty" data-design-text-token="body-sm">Cantilevered Mediterranean family villa with dry-stone courtyards and 610 sq m interior.</p>
+                </header>
+                <div class="flex items-center justify-between pt-gutter-md border-t border-muted-gold/20">
+                  <span class="font-mono text-mono-md text-warm-ivory tabular-nums" data-design-text-token="mono-md">€8,900,000</span>
+                  <span class="font-body text-body-sm text-ivory-muted tabular-nums" data-design-text-token="body-sm">5 Beds · 6 Baths</span>
+                </div>
+              </div>
+            </a>
+
+            <!-- Listing 4 -->
+            <a href="../property-details/PropertyDetailsPage.html" data-type="townhouse" data-region="switzerland" data-component-id="card-interactive-emerald" data-component-type="card" data-component-variant="interactive" class="property-card group h-full bg-emerald-green text-warm-ivory rounded-lg overflow-hidden shadow-lg border border-muted-gold/25 flex flex-col hover:-translate-y-0.5 hover:border-muted-gold/60 transition-all duration-card-hover ease-card-hover">
+              <div class="relative overflow-hidden aspect-[4/3] bg-deep-forest-green">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrB5kuK-etEANab35r0fXQ8DR0WJp5jRTcd-VBepIp90eGLm4I6K065Z-vGtV87thnMsXUsUyeHc5hXE7j45FNLHwZ_G-EtMT8bYRu2ED3j2KQGjTZVEmPu1JSwhHIzTEP8syofpIIGUvkKX1p17YZVhkGnz5Bi_2daaJHVCJi1mPPUVjkYjXI08QWuzHQUEhazBB1QroB7DEV962ydKAWtp5fItsowpcs_UNfXstqc2r1TGLxYWOnzT" alt="Seefeld Limestone Townhouse in Zurich" class="w-full h-full object-cover group-hover:scale-[1.03] transition-transform duration-card-hover ease-card-hover" data-stitch-original-src="2a8842b38ccd60a8===../../images/townhouse_zurich.jpg">
+                <span class="absolute top-gutter-md left-gutter-md bg-muted-gold text-deep-forest-green px-3 py-1 rounded-full font-label text-label-sm uppercase" data-design-text-token="label-sm">Off-Market</span>
+              </div>
+              <div class="p-gutter-lg flex flex-col gap-gutter-md flex-1 justify-between">
+                <header class="flex flex-col gap-gutter-xs">
+                  <span class="font-label text-label-md text-ivory-muted uppercase" data-design-text-token="label-md">Seefeld, Zurich</span>
+                  <h2 class="font-headline text-headline-sm text-warm-ivory" data-design-text-token="headline-sm">Seefeld Limestone House</h2>
+                  <p class="font-body text-body-sm text-ivory-muted text-pretty" data-design-text-token="body-sm">Contemporary urban townhouse with bronze fenestration, private garden, and 490 sq m.</p>
+                </header>
+                <div class="flex items-center justify-between pt-gutter-md border-t border-muted-gold/20">
+                  <span class="font-mono text-mono-md text-warm-ivory tabular-nums" data-design-text-token="mono-md">CHF 9,400,000</span>
+                  <span class="font-body text-body-sm text-ivory-muted tabular-nums" data-design-text-token="body-sm">5 Beds · 5 Baths</span>
+                </div>
+              </div>
+            </a>
+
+            <!-- Listing 5 -->
+            <a href="../property-details/PropertyDetailsPage.html" data-type="chalet" data-region="switzerland" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="property-card group h-full bg-deep-forest-green text-warm-ivory rounded-lg overflow-hidden shadow-lg border border-muted-gold/25 flex flex-col hover:-translate-y-0.5 hover:border-muted-gold/60 transition-all duration-card-hover ease-card-hover">
+              <div class="relative overflow-hidden aspect-[4/3] bg-emerald-green">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrBJCN8bbREusVTsV3de5rTQltnVA72ORPUjIl2kOc074gyPWSMbELr5JjTSdiz8v4OL71VU9N1LkcP-5kIGfnYSmYsDwB1lYMoZQyWGJXTLTCYgML_KHDZ2ptbfpfHe7_zYMymdE2OI8A0QwAcZDrNaJGUIiC3q-Zh_Z3w5jcuWkl8F4gUF41inDroBau_rtzrkmdYcksXT3dEQJAlYiEE8wvtGcz0QEqfw4Nd2bs443__XRzcz" alt="Chalet Oberbort in Gstaad" class="w-full h-full object-cover group-hover:scale-[1.03] transition-transform duration-card-hover ease-card-hover" data-stitch-original-src="4e25da9a30ca8cfd===../../images/chalet_gstaad.jpg">
+                <span class="absolute top-gutter-md left-gutter-md bg-muted-gold text-deep-forest-green px-3 py-1 rounded-full font-label text-label-sm uppercase" data-design-text-token="label-sm">Alpine Estate</span>
+              </div>
+              <div class="p-gutter-lg flex flex-col gap-gutter-md flex-1 justify-between">
+                <header class="flex flex-col gap-gutter-xs">
+                  <span class="font-label text-label-md text-ivory-muted uppercase" data-design-text-token="label-md">Oberbort, Gstaad</span>
+                  <h2 class="font-headline text-headline-sm text-warm-ivory" data-design-text-token="headline-sm">Chalet Oberbort</h2>
+                  <p class="font-body text-body-sm text-ivory-muted text-pretty" data-design-text-token="body-sm">Aged timber and Valser stone alpine family residence spanning 950 sq m with mountain views.</p>
+                </header>
+                <div class="flex items-center justify-between pt-gutter-md border-t border-muted-gold/20">
+                  <span class="font-mono text-mono-md text-warm-ivory tabular-nums" data-design-text-token="mono-md">CHF 18,750,000</span>
+                  <span class="font-body text-body-sm text-ivory-muted tabular-nums" data-design-text-token="body-sm">7 Beds · 8 Baths</span>
+                </div>
+              </div>
+            </a>
+
+            <!-- Listing 6 -->
+            <a href="../property-details/PropertyDetailsPage.html" data-type="villa" data-region="italy" data-component-id="card-interactive-emerald" data-component-type="card" data-component-variant="interactive" class="property-card group h-full bg-emerald-green text-warm-ivory rounded-lg overflow-hidden shadow-lg border border-muted-gold/25 flex flex-col hover:-translate-y-0.5 hover:border-muted-gold/60 transition-all duration-card-hover ease-card-hover">
+              <div class="relative overflow-hidden aspect-[4/3] bg-deep-forest-green">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrAW3hlJ5rolMlaTiQRSg1zKPc7sny2k5ai3jiD5ryS8ru58nk0A81TG9FYu7K8bNc11opWoPhFW8dCEpvVMqkH1J2wXmi2AqltRZZh4-0fYY1NNIA4KVJe5pGvYMjBvHR1JTTobkkTtOm1yDtTiB-cEG2rXu3xZPu8dFaAypA0nfGOqUsx2CqVoXYAd5ejE6cxfg4W_wfEZWSWqTURCrsKsBMNJrMX5mSMyFKQaDsyxy9GxxJOQnmk_NdgQSvoQfw" alt="Villa Cipressi in Val d&#39;Orcia" class="w-full h-full object-cover group-hover:scale-[1.03] transition-transform duration-card-hover ease-card-hover" data-stitch-original-src="d83be4bc78c5f2b3===../../images/hero_villa_architecture.jpg">
+                <span class="absolute top-gutter-md left-gutter-md bg-muted-gold text-deep-forest-green px-3 py-1 rounded-full font-label text-label-sm uppercase" data-design-text-token="label-sm">Country Estate</span>
+              </div>
+              <div class="p-gutter-lg flex flex-col gap-gutter-md flex-1 justify-between">
+                <header class="flex flex-col gap-gutter-xs">
+                  <span class="font-label text-label-md text-ivory-muted uppercase" data-design-text-token="label-md">Val d&#39;Orcia, Tuscany</span>
+                  <h2 class="font-headline text-headline-sm text-warm-ivory" data-design-text-token="headline-sm">Villa Cipressi</h2>
+                  <p class="font-body text-body-sm text-ivory-muted text-pretty" data-design-text-token="body-sm">Contemporary travertine villa set amid 12 hectares of private olive groves and reflection pool.</p>
+                </header>
+                <div class="flex items-center justify-between pt-gutter-md border-t border-muted-gold/20">
+                  <span class="font-mono text-mono-md text-warm-ivory tabular-nums" data-design-text-token="mono-md">€7,600,000</span>
+                  <span class="font-body text-body-sm text-ivory-muted tabular-nums" data-design-text-token="body-sm">5 Beds · 5 Baths</span>
+                </div>
+              </div>
+            </a>
+
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- Shared Footer -->
+    <footer class="bg-deep-forest-green text-warm-ivory border-t border-muted-gold/30">
+      <div class="max-w-7xl mx-auto px-gutter-md md:px-gutter-xl py-section-lg grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-gutter-xl">
+        <div class="flex flex-col gap-gutter-md">
+          <div class="flex items-center gap-gutter-sm">
+            <span class="w-2.5 h-2.5 rotate-45 bg-muted-gold inline-block shrink-0" aria-hidden="true"></span>
+            <span class="font-headline text-title-lg tracking-wider uppercase text-warm-ivory" data-design-text-token="title-lg">The Aurelia Estates</span>
+          </div>
+          <p class="font-body text-body-sm text-ivory-muted text-pretty" data-design-text-token="body-sm">
+            Discover Spaces. Experience Exceptional Living. International residential real estate advisory across London, Zurich, and Milan.
+          </p>
+        </div>
+
+        <div class="flex flex-col gap-gutter-sm">
+          <h3 class="font-label text-label-md text-warm-ivory uppercase mb-gutter-xs" data-design-text-token="label-md">Portfolio</h3>
+          <a href="../properties/PropertiesPage.html" class="font-body text-body-sm text-ivory-muted hover:text-warm-ivory" data-design-text-token="body-sm">All Residences</a>
+          <a href="../properties/PropertiesPage.html" class="font-body text-body-sm text-ivory-muted hover:text-warm-ivory" data-design-text-token="body-sm">Architectural Villas</a>
+          <a href="../properties/PropertiesPage.html" class="font-body text-body-sm text-ivory-muted hover:text-warm-ivory" data-design-text-token="body-sm">Luxury Penthouses</a>
+          <a href="../property-details/PropertyDetailsPage.html" class="font-body text-body-sm text-ivory-muted hover:text-warm-ivory" data-design-text-token="body-sm">Featured: Villa Torno</a>
+        </div>
+
+        <div class="flex flex-col gap-gutter-sm">
+          <h3 class="font-label text-label-md text-warm-ivory uppercase mb-gutter-xs" data-design-text-token="label-md">Advisory</h3>
+          <a href="../about/AboutPage.html" class="font-body text-body-sm text-ivory-muted hover:text-warm-ivory" data-design-text-token="body-sm">About the Agency</a>
+          <a href="../services/ServicesPage.html" class="font-body text-body-sm text-ivory-muted hover:text-warm-ivory" data-design-text-token="body-sm">Private Services</a>
+          <a href="../services/ServicesPage.html" class="font-body text-body-sm text-ivory-muted hover:text-warm-ivory" data-design-text-token="body-sm">Investment Guidance</a>
+          <a href="../contact/ContactPage.html" class="font-body text-body-sm text-ivory-muted hover:text-warm-ivory" data-design-text-token="body-sm">Offices &amp; Contact</a>
+        </div>
+
+        <div class="flex flex-col gap-gutter-sm">
+          <h3 class="font-label text-label-md text-warm-ivory uppercase mb-gutter-xs" data-design-text-token="label-md">Private Desk</h3>
+          <p class="font-mono text-mono-md text-warm-ivory tabular-nums" data-design-text-token="mono-md">+44 20 7946 0821</p>
+          <p class="font-body text-body-sm text-ivory-muted" data-design-text-token="body-sm">concierge@aureliaestates.com</p>
+          <a href="../contact/ContactPage.html" class="inline-flex items-center gap-gutter-xs font-label text-label-md text-warm-ivory hover:text-ivory-muted mt-gutter-xs">
+            <span class="material-symbols-outlined text-muted-gold text-[18px]" aria-hidden="true">chat</span>
+            <span data-design-text-token="label-md">WhatsApp Private Line</span>
+          </a>
+        </div>
+      </div>
+      <div class="border-t border-muted-gold/20">
+        <div class="max-w-7xl mx-auto px-gutter-md md:px-gutter-xl py-gutter-lg flex flex-col sm:flex-row items-center justify-between gap-gutter-sm">
+          <span class="font-body text-body-sm text-ivory-muted" data-design-text-token="body-sm">© 2026 The Aurelia Estates. All rights reserved.</span>
+          <span class="font-body text-body-sm text-ivory-muted" data-design-text-token="body-sm">London · Zurich · Milan</span>
+        </div>
+      </div>
+    </footer>
+
+  </div>
+
+  <script>
+    const menuBtn = document.getElementById('mobile-menu-btn');
+    const mobileMenu = document.getElementById('mobile-menu');
+    if (menuBtn && mobileMenu) {
+      menuBtn.addEventListener('click', () => {
+        const isHidden = mobileMenu.classList.contains('hidden');
+        mobileMenu.classList.toggle('hidden');
+        menuBtn.setAttribute('aria-expanded', String(isHidden));
+      });
+    }
+
+    let activeType = 'all';
+    let activeRegion = 'all';
+    const pills = document.querySelectorAll('.filter-pill');
+    const regionSelect = document.getElementById('region-filter');
+    const cards = document.querySelectorAll('.property-card');
+    const countLabel = document.getElementById('results-count');
+
+    function applyFilters() {
+      let visible = 0;
+      cards.forEach((card) => {
+        const matchType = activeType === 'all' || card.dataset.type === activeType;
+        const matchRegion = activeRegion === 'all' || card.dataset.region === activeRegion;
+        if (matchType && matchRegion) {
+          card.classList.remove('hidden');
+          visible++;
+        } else {
+          card.classList.add('hidden');
+        }
+      });
+      if (countLabel) {
+        countLabel.textContent = `${visible} ${visible === 1 ? 'Residence' : 'Residences'}`;
+      }
+    }
+
+    pills.forEach((pill) => {
+      pill.addEventListener('click', () => {
+        activeType = pill.dataset.filter || 'all';
+        pills.forEach((p) => {
+          p.classList.remove('bg-deep-forest-green', 'text-warm-ivory');
+          p.classList.add('bg-surface-container', 'text-on-surface');
+        });
+        pill.classList.remove('bg-surface-container', 'text-on-surface');
+        pill.classList.add('bg-deep-forest-green', 'text-warm-ivory');
+        applyFilters();
+      });
+    });
+
+    if (regionSelect) {
+      regionSelect.addEventListener('change', (e) => {
+        activeRegion = e.target.value;
+        applyFilters();
+      });
+    }
+  </script>
+
+
+</body></html>

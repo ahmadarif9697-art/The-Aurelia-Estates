@@ -1,0 +1,375 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact — The Aurelia Estates</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="856e9b3c6eccd129===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'deep-forest-green': '#173D32',
+        'emerald-green': '#285344',
+        'muted-gold': '#C5A46D',
+        'warm-ivory': '#F7F5EF',
+        'charcoal': '#252A27',
+        'primary': '#173D32',
+        'on-primary': '#F7F5EF',
+        'secondary': '#285344',
+        'on-secondary': '#F7F5EF',
+        'accent': '#C5A46D',
+        'on-accent': '#173D32',
+        'accent-hover': '#B3915A',
+        'surface': '#F7F5EF',
+        'on-surface': '#252A27',
+        'surface-container-low': '#FBF9F5',
+        'surface-container': '#EBE7DD',
+        'on-surface-variant': '#4A524D',
+        'ivory-muted': '#D6E6DE',
+        'outline': '#D4CEC1',
+        'outline-variant': '#E2DDD2',
+        'error': '#BA1A1A',
+        'on-error': '#FFFFFF',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section-sm': '48px',
+        'section-lg': '80px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Crimson Pro"', 'sans-serif'],
+        'headline': ['"Crimson Pro"', 'sans-serif'],
+        'title': ['"Lato"', 'sans-serif'],
+        'body': ['"Lato"', 'sans-serif'],
+        'label': ['"Lato"', 'sans-serif'],
+        'mono': ['"Spline Sans Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['56px', { lineHeight: '62px', letterSpacing: '-0.5px', fontWeight: '500' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.25px', fontWeight: '500' }],
+        'display-md': ['44px', { lineHeight: '50px', letterSpacing: '-0.25px', fontWeight: '500' }],
+        'display-md-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '500' }],
+        'headline-lg': ['36px', { lineHeight: '42px', letterSpacing: '-0.2px', fontWeight: '500' }],
+        'headline-lg-mobile': ['26px', { lineHeight: '32px', letterSpacing: '-0.1px', fontWeight: '500' }],
+        'headline-md': ['28px', { lineHeight: '34px', letterSpacing: '0px', fontWeight: '500' }],
+        'headline-sm': ['22px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '26px', letterSpacing: '0.1px', fontWeight: '700' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0.15px', fontWeight: '700' }],
+        'body-lg': ['17px', { lineHeight: '28px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'body-md': ['15px', { lineHeight: '24px', letterSpacing: '0.15px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '20px', letterSpacing: '0.2px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.6px', fontWeight: '700' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.8px', fontWeight: '700' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '1.0px', fontWeight: '700' }],
+        'mono-md': ['13px', { lineHeight: '18px', letterSpacing: '0.4px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '180ms',
+        'card-hover': '300ms',
+        'surface-enter': '350ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'card-hover': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'cubic-bezier(0.25, 0.1, 0.25, 1)',
+        'card-hover': 'cubic-bezier(0.22, 1, 0.36, 1)',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Crimson+Pro:ital,wght@0,400;0,500;0,600;0,700;1,400&amp;family=Lato:wght@300;400;700&amp;family=Spline+Sans+Mono:wght@400;500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased">
+  <div class="min-h-screen flex flex-col">
+
+    <!-- Shared Header -->
+    <header class="sticky top-0 z-40 bg-deep-forest-green text-warm-ivory border-b border-muted-gold/25">
+      <div class="max-w-7xl mx-auto px-gutter-md md:px-gutter-xl h-20 flex items-center justify-between gap-gutter-lg">
+        <a href="../home/HomePage.html" class="flex items-center gap-gutter-sm group focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-muted-gold rounded">
+          <span class="w-2.5 h-2.5 rotate-45 bg-muted-gold inline-block shrink-0" aria-hidden="true"></span>
+          <span class="font-headline text-title-lg tracking-wider uppercase text-warm-ivory" data-design-text-token="title-lg">The Aurelia Estates</span>
+        </a>
+
+        <nav aria-label="Primary Navigation" class="hidden md:flex items-center gap-gutter-xl">
+          <a href="../home/HomePage.html" class="font-label text-label-lg text-ivory-muted hover:text-warm-ivory pb-1 transition-colors duration-state-change ease-state-change" data-design-text-token="label-lg">Home</a>
+          <a href="../properties/PropertiesPage.html" class="font-label text-label-lg text-ivory-muted hover:text-warm-ivory pb-1 transition-colors duration-state-change ease-state-change" data-design-text-token="label-lg">Properties</a>
+          <a href="../about/AboutPage.html" class="font-label text-label-lg text-ivory-muted hover:text-warm-ivory pb-1 transition-colors duration-state-change ease-state-change" data-design-text-token="label-lg">About</a>
+          <a href="../services/ServicesPage.html" class="font-label text-label-lg text-ivory-muted hover:text-warm-ivory pb-1 transition-colors duration-state-change ease-state-change" data-design-text-token="label-lg">Services</a>
+          <a href="../contact/ContactPage.html" class="font-label text-label-lg text-warm-ivory border-b-2 border-muted-gold pb-1 transition-colors duration-state-change ease-state-change" data-design-text-token="label-lg">Contact</a>
+        </nav>
+
+        <div class="flex items-center gap-gutter-md">
+          <a href="../contact/ContactPage.html" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="hidden md:inline-flex items-center justify-center px-5 py-2.5 rounded bg-muted-gold text-deep-forest-green font-label text-label-lg hover:bg-accent-hover transition-colors duration-state-change ease-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-warm-ivory">
+            <span data-design-text-token="label-lg">Private Consultation</span>
+          </a>
+          <button type="button" id="mobile-menu-btn" aria-label="Toggle navigation menu" aria-expanded="false" class="md:hidden inline-flex items-center justify-center w-10 h-10 rounded border border-muted-gold/40 text-warm-ivory hover:bg-emerald-green transition-colors duration-state-change ease-state-change">
+            <span class="material-symbols-outlined text-[22px]" aria-hidden="true">menu</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- Mobile Drawer -->
+      <div id="mobile-menu" class="hidden md:hidden bg-emerald-green border-t border-muted-gold/25 px-gutter-md py-gutter-lg">
+        <nav class="flex flex-col gap-gutter-md" aria-label="Mobile Navigation">
+          <a href="../home/HomePage.html" class="font-label text-label-lg text-ivory-muted hover:text-warm-ivory" data-design-text-token="label-lg">Home</a>
+          <a href="../properties/PropertiesPage.html" class="font-label text-label-lg text-ivory-muted hover:text-warm-ivory" data-design-text-token="label-lg">Properties</a>
+          <a href="../about/AboutPage.html" class="font-label text-label-lg text-ivory-muted hover:text-warm-ivory" data-design-text-token="label-lg">About</a>
+          <a href="../services/ServicesPage.html" class="font-label text-label-lg text-ivory-muted hover:text-warm-ivory" data-design-text-token="label-lg">Services</a>
+          <a href="../contact/ContactPage.html" class="font-label text-label-lg text-warm-ivory" data-design-text-token="label-lg">Contact</a>
+          <a href="../contact/ContactPage.html" class="mt-gutter-sm inline-flex items-center justify-center px-5 py-3 rounded bg-muted-gold text-deep-forest-green font-label text-label-lg" data-design-text-token="label-lg">Private Consultation</a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="flex-1">
+
+      <!-- Editorial Page Header -->
+      <section class="bg-deep-forest-green text-warm-ivory py-section-sm border-b border-muted-gold/25">
+        <div class="max-w-7xl mx-auto px-gutter-md md:px-gutter-xl flex flex-col gap-gutter-sm">
+          <span class="font-label text-label-md text-ivory-muted uppercase" data-design-text-token="label-md">Private Client Desk</span>
+          <h1 class="font-headline text-display-md-mobile md:text-display-md text-warm-ivory text-balance" data-design-text-token="display-md">Arrange a Confidential Consultation</h1>
+          <p class="font-body text-body-lg text-ivory-muted max-w-2xl text-pretty" data-design-text-token="body-lg">
+            Connect directly with our senior partners in London, Zurich, or Milan for private viewings, appraisals, and off-market briefs.
+          </p>
+        </div>
+      </section>
+
+      <!-- Enquiry Form + Contact & WhatsApp Section -->
+      <section class="bg-surface py-section-lg">
+        <div class="max-w-7xl mx-auto px-gutter-md md:px-gutter-xl grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-start">
+
+          <!-- Left: Elegant Enquiry Form -->
+          <div class="lg:col-span-7 bg-surface-container-low rounded-lg p-gutter-xl border border-outline shadow-sm flex flex-col gap-gutter-lg">
+            <div class="flex flex-col gap-gutter-xs border-b border-outline pb-gutter-md">
+              <h2 class="font-headline text-headline-md text-on-surface" data-design-text-token="headline-md">Private Enquiry</h2>
+              <p class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">All correspondence is handled directly by a senior partner.</p>
+            </div>
+
+            <form id="contact-form" class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-lg">
+              <label data-component-id="input-field-text" data-component-type="input-field" data-component-variant="text" class="flex flex-col gap-gutter-xs">
+                <span class="font-label text-label-md text-on-surface" data-design-text-token="label-md">Full name</span>
+                <input type="text" required placeholder="Enter your full name" class="w-full rounded bg-surface border border-outline px-gutter-md py-3 font-body text-body-md text-on-surface placeholder:text-on-surface-variant/60 focus:border-deep-forest-green focus:ring-1 focus:ring-deep-forest-green focus:outline-none">
+              </label>
+
+              <label data-component-id="input-field-icon" data-component-type="input-field" data-component-variant="with-icon" class="flex flex-col gap-gutter-xs">
+                <span class="font-label text-label-md text-on-surface" data-design-text-token="label-md">Email address</span>
+                <div class="relative flex items-center">
+                  <span class="material-symbols-outlined text-[18px] text-on-surface-variant absolute left-3 pointer-events-none" aria-hidden="true">mail</span>
+                  <input type="email" required placeholder="client@privateoffice.com" inputmode="email" class="w-full rounded bg-surface border border-outline pl-10 pr-gutter-md py-3 font-body text-body-md text-on-surface placeholder:text-on-surface-variant/60 focus:border-deep-forest-green focus:ring-1 focus:ring-deep-forest-green focus:outline-none">
+                </div>
+              </label>
+
+              <label class="flex flex-col gap-gutter-xs">
+                <span class="font-label text-label-md text-on-surface" data-design-text-token="label-md">Telephone</span>
+                <input type="tel" placeholder="+44 20 0000 0000" class="w-full rounded bg-surface border border-outline px-gutter-md py-3 font-body text-body-md text-on-surface placeholder:text-on-surface-variant/60 focus:border-deep-forest-green focus:ring-1 focus:ring-deep-forest-green focus:outline-none">
+              </label>
+
+              <label class="flex flex-col gap-gutter-xs">
+                <span class="font-label text-label-md text-on-surface" data-design-text-token="label-md">Advisory Desk</span>
+                <select class="w-full rounded bg-surface border border-outline px-gutter-md py-3 font-body text-body-md text-on-surface focus:border-deep-forest-green focus:ring-1 focus:ring-deep-forest-green focus:outline-none">
+                  <option value="acquisition">Property Acquisition</option>
+                  <option value="sale">Private Sale &amp; Valuation</option>
+                  <option value="consultation">Architectural Consultation</option>
+                  <option value="investment">Investment Guidance</option>
+                </select>
+              </label>
+
+              <label class="sm:col-span-2 flex flex-col gap-gutter-xs">
+                <span class="font-label text-label-md text-on-surface" data-design-text-token="label-md">Message &amp; Residence Reference</span>
+                <textarea rows="4" required placeholder="Share your preferred regions, timeline, or specific residence of interest..." class="w-full rounded bg-surface border border-outline px-gutter-md py-3 font-body text-body-md text-on-surface placeholder:text-on-surface-variant/60 focus:border-deep-forest-green focus:ring-1 focus:ring-deep-forest-green focus:outline-none"></textarea>
+              </label>
+
+              <div class="sm:col-span-2">
+                <button type="submit" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-xl py-3.5 rounded bg-deep-forest-green text-warm-ivory font-label text-label-lg hover:bg-emerald-green transition-colors duration-state-change ease-state-change">
+                  <span data-design-text-token="label-lg">Send Private Enquiry</span>
+                  <span class="material-symbols-outlined text-[18px]" aria-hidden="true">arrow_forward</span>
+                </button>
+              </div>
+            </form>
+
+            <div id="contact-confirmation" class="hidden rounded bg-deep-forest-green text-warm-ivory p-gutter-md font-body text-body-sm">
+              Thank you. Your enquiry has been assigned to a senior advisor and will receive a personal response within two hours.
+            </div>
+          </div>
+
+          <!-- Right: WhatsApp & Direct Contact Cards -->
+          <div class="lg:col-span-5 flex flex-col gap-gutter-lg">
+
+            <!-- WhatsApp Enquiry Section -->
+            <article class="bg-deep-forest-green text-warm-ivory rounded-lg p-gutter-xl shadow-lg border border-muted-gold/30 flex flex-col gap-gutter-md">
+              <div class="flex items-center justify-between">
+                <span class="font-label text-label-sm text-ivory-muted uppercase" data-design-text-token="label-sm">Instant Concierge</span>
+                <span class="material-symbols-outlined text-muted-gold text-[26px]" aria-hidden="true">chat</span>
+              </div>
+              <h2 class="font-headline text-headline-md text-warm-ivory" data-design-text-token="headline-md">WhatsApp Private Line</h2>
+              <p class="font-body text-body-md text-ivory-muted text-pretty" data-design-text-token="body-md">
+                For immediate viewing availability, floor plans, or international travel coordination with our advisors.
+              </p>
+              <div class="font-mono text-mono-md text-warm-ivory tabular-nums" data-design-text-token="mono-md">+44 7700 900412</div>
+              <a href="https://wa.me/447700900412" target="_blank" rel="noopener noreferrer" class="mt-gutter-xs inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-3 rounded bg-muted-gold text-deep-forest-green font-label text-label-lg hover:bg-accent-hover transition-colors duration-state-change ease-state-change">
+                <span data-design-text-token="label-lg">Message on WhatsApp</span>
+                <span class="material-symbols-outlined text-[18px]" aria-hidden="true">open_in_new</span>
+              </a>
+            </article>
+
+            <!-- Direct Contact Information Card -->
+            <article class="bg-emerald-green text-warm-ivory rounded-lg p-gutter-xl shadow-lg border border-muted-gold/25 flex flex-col gap-gutter-md">
+              <span class="font-label text-label-sm text-ivory-muted uppercase" data-design-text-token="label-sm">Direct Desk</span>
+              <h2 class="font-headline text-headline-sm text-warm-ivory" data-design-text-token="headline-sm">Private Client Telephone &amp; Email</h2>
+              <div class="flex flex-col gap-gutter-sm pt-gutter-xs border-t border-muted-gold/20">
+                <div class="flex items-center gap-gutter-sm">
+                  <span class="material-symbols-outlined text-muted-gold text-[18px]" aria-hidden="true">call</span>
+                  <span class="font-mono text-mono-md text-warm-ivory tabular-nums" data-design-text-token="mono-md">+44 20 7946 0821</span>
+                </div>
+                <div class="flex items-center gap-gutter-sm">
+                  <span class="material-symbols-outlined text-muted-gold text-[18px]" aria-hidden="true">mail</span>
+                  <span class="font-body text-body-md text-warm-ivory" data-design-text-token="body-md">concierge@aureliaestates.com</span>
+                </div>
+                <div class="flex items-center gap-gutter-sm">
+                  <span class="material-symbols-outlined text-muted-gold text-[18px]" aria-hidden="true">schedule</span>
+                  <span class="font-body text-body-sm text-ivory-muted" data-design-text-token="body-sm">Monday – Saturday, 08:30 – 19:30 CET</span>
+                </div>
+              </div>
+            </article>
+
+          </div>
+        </div>
+      </section>
+
+      <!-- Office Information Cards -->
+      <section class="bg-surface-container py-section-lg border-t border-outline">
+        <div class="max-w-7xl mx-auto px-gutter-md md:px-gutter-xl flex flex-col gap-gutter-xl">
+          <div class="flex flex-col gap-gutter-xs">
+            <span class="font-label text-label-md text-deep-forest-green uppercase" data-design-text-token="label-md">International Salons</span>
+            <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-on-surface" data-design-text-token="headline-lg">Our European Offices</h2>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-gutter-xl items-stretch">
+            <article class="bg-deep-forest-green text-warm-ivory rounded-lg p-gutter-xl shadow-lg border border-muted-gold/25 flex flex-col justify-between gap-gutter-md h-full">
+              <div class="flex flex-col gap-gutter-xs">
+                <span class="font-label text-label-sm text-ivory-muted uppercase" data-design-text-token="label-sm">United Kingdom</span>
+                <h3 class="font-headline text-headline-sm text-warm-ivory" data-design-text-token="headline-sm">London — Mayfair</h3>
+                <p class="font-body text-body-md text-ivory-muted mt-gutter-xs text-balance" data-design-text-token="body-md">24 Grosvenor Street, Mayfair, London W1K 4QN</p>
+              </div>
+              <span class="font-mono text-mono-md text-warm-ivory pt-gutter-md border-t border-muted-gold/20 tabular-nums" data-design-text-token="mono-md">+44 20 7946 0821</span>
+            </article>
+
+            <article class="bg-emerald-green text-warm-ivory rounded-lg p-gutter-xl shadow-lg border border-muted-gold/25 flex flex-col justify-between gap-gutter-md h-full">
+              <div class="flex flex-col gap-gutter-xs">
+                <span class="font-label text-label-sm text-ivory-muted uppercase" data-design-text-token="label-sm">Switzerland</span>
+                <h3 class="font-headline text-headline-sm text-warm-ivory" data-design-text-token="headline-sm">Zurich — Talstrasse</h3>
+                <p class="font-body text-body-md text-ivory-muted mt-gutter-xs" data-design-text-token="body-md">Talstrasse 82, 8001 Zürich, Switzerland</p>
+              </div>
+              <span class="font-mono text-mono-md text-warm-ivory pt-gutter-md border-t border-muted-gold/20 tabular-nums" data-design-text-token="mono-md">+41 44 580 24 10</span>
+            </article>
+
+            <article class="bg-deep-forest-green text-warm-ivory rounded-lg p-gutter-xl shadow-lg border border-muted-gold/25 flex flex-col justify-between gap-gutter-md h-full">
+              <div class="flex flex-col gap-gutter-xs">
+                <span class="font-label text-label-sm text-ivory-muted uppercase" data-design-text-token="label-sm">Italy</span>
+                <h3 class="font-headline text-headline-sm text-warm-ivory" data-design-text-token="headline-sm">Milan — Brera</h3>
+                <p class="font-body text-body-md text-ivory-muted mt-gutter-xs" data-design-text-token="body-md">Via Solferino 18, 20121 Milano MI, Italy</p>
+              </div>
+              <span class="font-mono text-mono-md text-warm-ivory pt-gutter-md border-t border-muted-gold/20 tabular-nums" data-design-text-token="mono-md">+39 02 9475 3180</span>
+            </article>
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- Shared Footer -->
+    <footer class="bg-deep-forest-green text-warm-ivory border-t border-muted-gold/30">
+      <div class="max-w-7xl mx-auto px-gutter-md md:px-gutter-xl py-section-lg grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-gutter-xl">
+        <div class="flex flex-col gap-gutter-md">
+          <div class="flex items-center gap-gutter-sm">
+            <span class="w-2.5 h-2.5 rotate-45 bg-muted-gold inline-block shrink-0" aria-hidden="true"></span>
+            <span class="font-headline text-title-lg tracking-wider uppercase text-warm-ivory" data-design-text-token="title-lg">The Aurelia Estates</span>
+          </div>
+          <p class="font-body text-body-sm text-ivory-muted text-pretty" data-design-text-token="body-sm">
+            Discover Spaces. Experience Exceptional Living. International residential real estate advisory across London, Zurich, and Milan.
+          </p>
+        </div>
+
+        <div class="flex flex-col gap-gutter-sm">
+          <h3 class="font-label text-label-md text-warm-ivory uppercase mb-gutter-xs" data-design-text-token="label-md">Portfolio</h3>
+          <a href="../properties/PropertiesPage.html" class="font-body text-body-sm text-ivory-muted hover:text-warm-ivory" data-design-text-token="body-sm">All Residences</a>
+          <a href="../properties/PropertiesPage.html" class="font-body text-body-sm text-ivory-muted hover:text-warm-ivory" data-design-text-token="body-sm">Architectural Villas</a>
+          <a href="../properties/PropertiesPage.html" class="font-body text-body-sm text-ivory-muted hover:text-warm-ivory" data-design-text-token="body-sm">Luxury Penthouses</a>
+          <a href="../property-details/PropertyDetailsPage.html" class="font-body text-body-sm text-ivory-muted hover:text-warm-ivory" data-design-text-token="body-sm">Featured: Villa Torno</a>
+        </div>
+
+        <div class="flex flex-col gap-gutter-sm">
+          <h3 class="font-label text-label-md text-warm-ivory uppercase mb-gutter-xs" data-design-text-token="label-md">Advisory</h3>
+          <a href="../about/AboutPage.html" class="font-body text-body-sm text-ivory-muted hover:text-warm-ivory" data-design-text-token="body-sm">About the Agency</a>
+          <a href="../services/ServicesPage.html" class="font-body text-body-sm text-ivory-muted hover:text-warm-ivory" data-design-text-token="body-sm">Private Services</a>
+          <a href="../services/ServicesPage.html" class="font-body text-body-sm text-ivory-muted hover:text-warm-ivory" data-design-text-token="body-sm">Investment Guidance</a>
+          <a href="../contact/ContactPage.html" class="font-body text-body-sm text-ivory-muted hover:text-warm-ivory" data-design-text-token="body-sm">Offices &amp; Contact</a>
+        </div>
+
+        <div class="flex flex-col gap-gutter-sm">
+          <h3 class="font-label text-label-md text-warm-ivory uppercase mb-gutter-xs" data-design-text-token="label-md">Private Desk</h3>
+          <p class="font-mono text-mono-md text-warm-ivory tabular-nums" data-design-text-token="mono-md">+44 20 7946 0821</p>
+          <p class="font-body text-body-sm text-ivory-muted" data-design-text-token="body-sm">concierge@aureliaestates.com</p>
+          <a href="../contact/ContactPage.html" class="inline-flex items-center gap-gutter-xs font-label text-label-md text-warm-ivory hover:text-ivory-muted mt-gutter-xs">
+            <span class="material-symbols-outlined text-muted-gold text-[18px]" aria-hidden="true">chat</span>
+            <span data-design-text-token="label-md">WhatsApp Private Line</span>
+          </a>
+        </div>
+      </div>
+      <div class="border-t border-muted-gold/20">
+        <div class="max-w-7xl mx-auto px-gutter-md md:px-gutter-xl py-gutter-lg flex flex-col sm:flex-row items-center justify-between gap-gutter-sm">
+          <span class="font-body text-body-sm text-ivory-muted" data-design-text-token="body-sm">© 2026 The Aurelia Estates. All rights reserved.</span>
+          <span class="font-body text-body-sm text-ivory-muted" data-design-text-token="body-sm">London · Zurich · Milan</span>
+        </div>
+      </div>
+    </footer>
+
+  </div>
+
+  <script>
+    const menuBtn = document.getElementById('mobile-menu-btn');
+    const mobileMenu = document.getElementById('mobile-menu');
+    if (menuBtn && mobileMenu) {
+      menuBtn.addEventListener('click', () => {
+        const isHidden = mobileMenu.classList.contains('hidden');
+        mobileMenu.classList.toggle('hidden');
+        menuBtn.setAttribute('aria-expanded', String(isHidden));
+      });
+    }
+
+    const contactForm = document.getElementById('contact-form');
+    const contactConf = document.getElementById('contact-confirmation');
+    if (contactForm && contactConf) {
+      contactForm.addEventListener('submit', (e) => {
+        e.preventDefault();
+        contactConf.classList.remove('hidden');
+        contactForm.reset();
+      });
+    }
+  </script>
+
+
+</body></html>

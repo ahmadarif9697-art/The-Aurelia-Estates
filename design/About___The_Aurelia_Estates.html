@@ -1,0 +1,346 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About — The Aurelia Estates</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="856e9b3c6eccd129===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'deep-forest-green': '#173D32',
+        'emerald-green': '#285344',
+        'muted-gold': '#C5A46D',
+        'warm-ivory': '#F7F5EF',
+        'charcoal': '#252A27',
+        'primary': '#173D32',
+        'on-primary': '#F7F5EF',
+        'secondary': '#285344',
+        'on-secondary': '#F7F5EF',
+        'accent': '#C5A46D',
+        'on-accent': '#173D32',
+        'accent-hover': '#B3915A',
+        'surface': '#F7F5EF',
+        'on-surface': '#252A27',
+        'surface-container-low': '#FBF9F5',
+        'surface-container': '#EBE7DD',
+        'on-surface-variant': '#4A524D',
+        'ivory-muted': '#D6E6DE',
+        'outline': '#D4CEC1',
+        'outline-variant': '#E2DDD2',
+        'error': '#BA1A1A',
+        'on-error': '#FFFFFF',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section-sm': '48px',
+        'section-lg': '80px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Crimson Pro"', 'sans-serif'],
+        'headline': ['"Crimson Pro"', 'sans-serif'],
+        'title': ['"Lato"', 'sans-serif'],
+        'body': ['"Lato"', 'sans-serif'],
+        'label': ['"Lato"', 'sans-serif'],
+        'mono': ['"Spline Sans Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['56px', { lineHeight: '62px', letterSpacing: '-0.5px', fontWeight: '500' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.25px', fontWeight: '500' }],
+        'display-md': ['44px', { lineHeight: '50px', letterSpacing: '-0.25px', fontWeight: '500' }],
+        'display-md-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '500' }],
+        'headline-lg': ['36px', { lineHeight: '42px', letterSpacing: '-0.2px', fontWeight: '500' }],
+        'headline-lg-mobile': ['26px', { lineHeight: '32px', letterSpacing: '-0.1px', fontWeight: '500' }],
+        'headline-md': ['28px', { lineHeight: '34px', letterSpacing: '0px', fontWeight: '500' }],
+        'headline-sm': ['22px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '26px', letterSpacing: '0.1px', fontWeight: '700' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0.15px', fontWeight: '700' }],
+        'body-lg': ['17px', { lineHeight: '28px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'body-md': ['15px', { lineHeight: '24px', letterSpacing: '0.15px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '20px', letterSpacing: '0.2px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.6px', fontWeight: '700' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.8px', fontWeight: '700' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '1.0px', fontWeight: '700' }],
+        'mono-md': ['13px', { lineHeight: '18px', letterSpacing: '0.4px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '180ms',
+        'card-hover': '300ms',
+        'surface-enter': '350ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'card-hover': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'cubic-bezier(0.25, 0.1, 0.25, 1)',
+        'card-hover': 'cubic-bezier(0.22, 1, 0.36, 1)',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Crimson+Pro:ital,wght@0,400;0,500;0,600;0,700;1,400&amp;family=Lato:wght@300;400;700&amp;family=Spline+Sans+Mono:wght@400;500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased">
+  <div class="min-h-screen flex flex-col">
+
+    <!-- Shared Header -->
+    <header class="sticky top-0 z-40 bg-deep-forest-green text-warm-ivory border-b border-muted-gold/25">
+      <div class="max-w-7xl mx-auto px-gutter-md md:px-gutter-xl h-20 flex items-center justify-between gap-gutter-lg">
+        <a href="../home/HomePage.html" class="flex items-center gap-gutter-sm group focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-muted-gold rounded">
+          <span class="w-2.5 h-2.5 rotate-45 bg-muted-gold inline-block shrink-0" aria-hidden="true"></span>
+          <span class="font-headline text-title-lg tracking-wider uppercase text-warm-ivory" data-design-text-token="title-lg">The Aurelia Estates</span>
+        </a>
+
+        <nav aria-label="Primary Navigation" class="hidden md:flex items-center gap-gutter-xl">
+          <a href="../home/HomePage.html" class="font-label text-label-lg text-ivory-muted hover:text-warm-ivory pb-1 transition-colors duration-state-change ease-state-change" data-design-text-token="label-lg">Home</a>
+          <a href="../properties/PropertiesPage.html" class="font-label text-label-lg text-ivory-muted hover:text-warm-ivory pb-1 transition-colors duration-state-change ease-state-change" data-design-text-token="label-lg">Properties</a>
+          <a href="../about/AboutPage.html" class="font-label text-label-lg text-warm-ivory border-b-2 border-muted-gold pb-1 transition-colors duration-state-change ease-state-change" data-design-text-token="label-lg">About</a>
+          <a href="../services/ServicesPage.html" class="font-label text-label-lg text-ivory-muted hover:text-warm-ivory pb-1 transition-colors duration-state-change ease-state-change" data-design-text-token="label-lg">Services</a>
+          <a href="../contact/ContactPage.html" class="font-label text-label-lg text-ivory-muted hover:text-warm-ivory pb-1 transition-colors duration-state-change ease-state-change" data-design-text-token="label-lg">Contact</a>
+        </nav>
+
+        <div class="flex items-center gap-gutter-md">
+          <a href="../contact/ContactPage.html" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="hidden md:inline-flex items-center justify-center px-5 py-2.5 rounded bg-muted-gold text-deep-forest-green font-label text-label-lg hover:bg-accent-hover transition-colors duration-state-change ease-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-warm-ivory">
+            <span data-design-text-token="label-lg">Private Consultation</span>
+          </a>
+          <button type="button" id="mobile-menu-btn" aria-label="Toggle navigation menu" aria-expanded="false" class="md:hidden inline-flex items-center justify-center w-10 h-10 rounded border border-muted-gold/40 text-warm-ivory hover:bg-emerald-green transition-colors duration-state-change ease-state-change">
+            <span class="material-symbols-outlined text-[22px]" aria-hidden="true">menu</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- Mobile Drawer -->
+      <div id="mobile-menu" class="hidden md:hidden bg-emerald-green border-t border-muted-gold/25 px-gutter-md py-gutter-lg">
+        <nav class="flex flex-col gap-gutter-md" aria-label="Mobile Navigation">
+          <a href="../home/HomePage.html" class="font-label text-label-lg text-ivory-muted hover:text-warm-ivory" data-design-text-token="label-lg">Home</a>
+          <a href="../properties/PropertiesPage.html" class="font-label text-label-lg text-ivory-muted hover:text-warm-ivory" data-design-text-token="label-lg">Properties</a>
+          <a href="../about/AboutPage.html" class="font-label text-label-lg text-warm-ivory" data-design-text-token="label-lg">About</a>
+          <a href="../services/ServicesPage.html" class="font-label text-label-lg text-ivory-muted hover:text-warm-ivory" data-design-text-token="label-lg">Services</a>
+          <a href="../contact/ContactPage.html" class="font-label text-label-lg text-ivory-muted hover:text-warm-ivory" data-design-text-token="label-lg">Contact</a>
+          <a href="../contact/ContactPage.html" class="mt-gutter-sm inline-flex items-center justify-center px-5 py-3 rounded bg-muted-gold text-deep-forest-green font-label text-label-lg" data-design-text-token="label-lg">Private Consultation</a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="flex-1">
+
+      <!-- Editorial Hero -->
+      <section class="relative bg-deep-forest-green text-warm-ivory overflow-hidden">
+        <div class="relative min-h-[400px] flex items-center">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrDpIRWULgwcPJGZkTO1CifY6tf6EqWBqKGWBHPLiD2uKHNdzoFGX0lSZ6i2ZMHKMk7SAtDn_8p-xcRSbAs2NUfByheN0gN-YOviVlYEIFrkCdgu1fk7vvecQ_I5SZC8Ekn63F-mBfbxqGDqRVHa0l3Y1giDvMpE7taSD10d79XPXY-jEoQDqr_p_DmMc-Udt_1Jn-rVge7bnKrtHxgZgbHBpmMWXdgM4wIou8NbsOKeOdOkR9qkRQaqMHfwg8xDFsk" alt="The Aurelia Estates architectural library and advisory salon" class="absolute inset-0 w-full h-full object-cover" data-stitch-original-src="76b04cda6363696e===../../images/about_editorial_atelier.jpg">
+          <div class="absolute inset-0 bg-deep-forest-green/80" aria-hidden="true"></div>
+          <div class="relative z-10 max-w-7xl mx-auto px-gutter-md md:px-gutter-xl py-section-lg w-full">
+            <div class="max-w-3xl flex flex-col gap-gutter-md">
+              <span class="font-label text-label-md text-ivory-muted uppercase" data-design-text-token="label-md">Our Heritage</span>
+              <h1 class="font-headline text-display-md-mobile md:text-display-md text-warm-ivory text-balance" data-design-text-token="display-md">Stewards of Enduring Residential Architecture</h1>
+              <p class="font-body text-body-lg text-ivory-muted text-pretty" data-design-text-token="body-lg">
+                Since 2014, The Aurelia Estates has advised private families and architectural patrons across Europe&#39;s most distinguished residential markets.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Agency Story -->
+      <section class="bg-surface py-section-lg">
+        <div class="max-w-7xl mx-auto px-gutter-md md:px-gutter-xl grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-start">
+          <div class="lg:col-span-7 flex flex-col gap-gutter-md">
+            <span class="font-label text-label-md text-deep-forest-green uppercase" data-design-text-token="label-md">Agency Story</span>
+            <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-on-surface text-balance" data-design-text-token="headline-lg">Founded on Architectural Conviction</h2>
+            <p class="font-body text-body-lg text-on-surface-variant text-pretty" data-design-text-token="body-lg">
+              The Aurelia Estates began as a boutique private office in Zurich, created for buyers who valued structural provenance, natural light, and landscape integration above fleeting trends.
+            </p>
+            <p class="font-body text-body-md text-on-surface-variant text-pretty" data-design-text-token="body-md">
+              Today, with partner desks in Mayfair, Zurich, and Milan, our team conducts the majority of its mandates privately—introducing landmark villas, lateral townhouses, and alpine estates to a vetted international clientele.
+            </p>
+          </div>
+          <div class="lg:col-span-5 bg-deep-forest-green text-warm-ivory rounded-lg p-gutter-xl shadow-lg border border-muted-gold/30 flex flex-col gap-gutter-md">
+            <span class="font-label text-label-sm text-ivory-muted uppercase" data-design-text-token="label-sm">Editorial Standard</span>
+            <blockquote class="font-headline text-headline-md text-warm-ivory italic text-pretty" data-design-text-token="headline-md">
+              “A great residence is not merely acquired; it is entrusted to a custodian who understands its craft.”
+            </blockquote>
+            <span class="font-body text-body-sm text-ivory-muted" data-design-text-token="body-sm">— Elena Vance, Managing Partner</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- Mission, Vision & Values -->
+      <section class="bg-surface-container py-section-lg border-y border-outline">
+        <div class="max-w-7xl mx-auto px-gutter-md md:px-gutter-xl flex flex-col gap-gutter-xl">
+          <div class="flex flex-col gap-gutter-xs">
+            <span class="font-label text-label-md text-deep-forest-green uppercase" data-design-text-token="label-md">Guiding Principles</span>
+            <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-on-surface" data-design-text-token="headline-lg">Mission, Vision &amp; Values</h2>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-gutter-xl items-stretch">
+            <article class="bg-deep-forest-green text-warm-ivory rounded-lg p-gutter-xl shadow-lg border border-muted-gold/25 flex flex-col gap-gutter-md h-full">
+              <span class="material-symbols-outlined text-muted-gold text-[28px]" aria-hidden="true">compass_calibration</span>
+              <h3 class="font-headline text-headline-sm text-warm-ivory" data-design-text-token="headline-sm">Our Mission</h3>
+              <p class="font-body text-body-md text-ivory-muted text-pretty" data-design-text-token="body-md">
+                To deliver transparent, architecturally informed residential representation that protects both capital and privacy for every client.
+              </p>
+            </article>
+
+            <article class="bg-emerald-green text-warm-ivory rounded-lg p-gutter-xl shadow-lg border border-muted-gold/25 flex flex-col gap-gutter-md h-full">
+              <span class="material-symbols-outlined text-muted-gold text-[28px]" aria-hidden="true">visibility</span>
+              <h3 class="font-headline text-headline-sm text-warm-ivory" data-design-text-token="headline-sm">Our Vision</h3>
+              <p class="font-body text-body-md text-ivory-muted text-pretty" data-design-text-token="body-md">
+                To remain Europe&#39;s most trusted independent residential advisory, defined by the calibre of our portfolio rather than volume.
+              </p>
+            </article>
+
+            <article class="bg-deep-forest-green text-warm-ivory rounded-lg p-gutter-xl shadow-lg border border-muted-gold/25 flex flex-col gap-gutter-md h-full">
+              <span class="material-symbols-outlined text-muted-gold text-[28px]" aria-hidden="true">shield</span>
+              <h3 class="font-headline text-headline-sm text-warm-ivory" data-design-text-token="headline-sm">Core Values</h3>
+              <p class="font-body text-body-md text-ivory-muted text-pretty" data-design-text-token="body-md">
+                Strict confidentiality, architectural literacy, long-term stewardship, and unhurried personal counsel across borders.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Team Profiles -->
+      <section class="bg-surface py-section-lg">
+        <div class="max-w-7xl mx-auto px-gutter-md md:px-gutter-xl flex flex-col gap-gutter-xl">
+          <div class="flex flex-col gap-gutter-xs">
+            <span class="font-label text-label-md text-deep-forest-green uppercase" data-design-text-token="label-md">Leadership</span>
+            <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-on-surface" data-design-text-token="headline-lg">Senior Advisory Partners</h2>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-gutter-xl items-stretch">
+            <!-- Partner 1 -->
+            <article class="bg-deep-forest-green text-warm-ivory rounded-lg overflow-hidden shadow-lg border border-muted-gold/25 flex flex-col h-full">
+              <div class="aspect-[3/4] overflow-hidden bg-emerald-green">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrDC4ikSpIBZEf-Ls6k_KAGc33iSjCDspgzZzdrQ7Z4w9RmNWdWsaYITipy99SJNFd7p9PhITmXSwqKUs0jc-qZeCQorPnnEtYaraGfNrU1tkXBS65fJK4phiQ9c8HFjutegwtNM9kOxZA2IlhnZOkWbVkNXLKtJ4TbESa1rzwzJZK3ouxp1q9vqMI1xXA-OhxKUh-dxrWxgDoVvLERUsBXxS1dmFEPjs7Ek1wU-IAkSgDGmPKUyqCRvhA" alt="Elena Vance, Managing Partner" class="w-full h-full object-cover" data-stitch-original-src="f079b105b141b200===../../images/team_elena_vance.jpg">
+              </div>
+              <div class="p-gutter-lg flex flex-col gap-gutter-xs flex-1 justify-between">
+                <div class="flex flex-col gap-gutter-xs">
+                  <span class="font-label text-label-sm text-ivory-muted uppercase" data-design-text-token="label-sm">Managing Partner</span>
+                  <h3 class="font-headline text-headline-sm text-warm-ivory" data-design-text-token="headline-sm">Elena Vance</h3>
+                  <p class="font-body text-body-sm text-ivory-muted text-pretty" data-design-text-token="body-sm">Oversees European off-market acquisitions across Lake Como, Milan, and Zurich.</p>
+                </div>
+                <span class="font-mono text-mono-md text-warm-ivory pt-gutter-sm border-t border-muted-gold/20" data-design-text-token="mono-md">Zurich · Milan</span>
+              </div>
+            </article>
+
+            <!-- Partner 2 -->
+            <article class="bg-emerald-green text-warm-ivory rounded-lg overflow-hidden shadow-lg border border-muted-gold/25 flex flex-col h-full">
+              <div class="aspect-[3/4] overflow-hidden bg-deep-forest-green">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrA8iX6x7faKJhRUwMTAdvy1RwvMlD5QjytInmqglw7sed14DgSw_Qhd3HJoU4azVwxceDcE5iVyzl1tif-3wSEPWEN9ty-MmSd0SDq5jF6m77SVHwAFrzpL9q4ojvoqxNVuZfLJ_5NNnW4-nYOd3ySjrD8_tOuErY89dRlflT_PW25ELPwitZqhG6exuzT_YYNXtlQs5_C88tfA7QIrKaiCXsOROi2CorvgONJxE7m0GBr4sKTIJ34h4v4" alt="Julian Thorne, Senior Architectural Advisor" class="w-full h-full object-cover" data-stitch-original-src="563c7233861f2406===../../images/team_julian_thorne.jpg">
+              </div>
+              <div class="p-gutter-lg flex flex-col gap-gutter-xs flex-1 justify-between">
+                <div class="flex flex-col gap-gutter-xs">
+                  <span class="font-label text-label-sm text-ivory-muted uppercase" data-design-text-token="label-sm">Senior Architectural Advisor</span>
+                  <h3 class="font-headline text-headline-sm text-warm-ivory" data-design-text-token="headline-sm">Julian Thorne</h3>
+                  <p class="font-body text-body-sm text-ivory-muted text-pretty" data-design-text-token="body-sm">Former chartered architect leading structural provenance and London prime mandates.</p>
+                </div>
+                <span class="font-mono text-mono-md text-warm-ivory pt-gutter-sm border-t border-muted-gold/20" data-design-text-token="mono-md">Mayfair, London</span>
+              </div>
+            </article>
+
+            <!-- Partner 3 -->
+            <article class="bg-deep-forest-green text-warm-ivory rounded-lg overflow-hidden shadow-lg border border-muted-gold/25 flex flex-col h-full">
+              <div class="aspect-[3/4] overflow-hidden bg-emerald-green">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrDEpQtdML-hWjStnyfxzmZ8gbKug1u8e6IA0cHR4AZkR54aVCD93da_8XoUAyDGvYHrUiSoD8N0Q-UlNWCihaDFElK1eo4IYiQuX2wqxGU9WdQ08y4PRQcvad4gv4xGjZBdzWzsdQYOhGHVKdl2gEi1N8fiLWScpt-aTsuGC_zVrUKmlaDRvGh9_4OpKFaANGGs-qWJNZOdjh--bdt3s86Crl4LWu5sM-LwvSbmEtVWjIrTn_HHAw5-zdE" alt="Claire Moreau, Head of Private Client Advisory" class="w-full h-full object-cover" data-stitch-original-src="67effafe285abce4===../../images/team_claire_moreau.jpg">
+              </div>
+              <div class="p-gutter-lg flex flex-col gap-gutter-xs flex-1 justify-between">
+                <div class="flex flex-col gap-gutter-xs">
+                  <span class="font-label text-label-sm text-ivory-muted uppercase" data-design-text-token="label-sm">Head of Private Client Advisory</span>
+                  <h3 class="font-headline text-headline-sm text-warm-ivory" data-design-text-token="headline-sm">Claire Moreau</h3>
+                  <p class="font-body text-body-sm text-ivory-muted text-pretty" data-design-text-token="body-sm">Directs family office relocations, cross-border structuring, and alpine estates.</p>
+                </div>
+                <span class="font-mono text-mono-md text-warm-ivory pt-gutter-sm border-t border-muted-gold/20" data-design-text-token="mono-md">Geneva · Gstaad</span>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- Shared Footer -->
+    <footer class="bg-deep-forest-green text-warm-ivory border-t border-muted-gold/30">
+      <div class="max-w-7xl mx-auto px-gutter-md md:px-gutter-xl py-section-lg grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-gutter-xl">
+        <div class="flex flex-col gap-gutter-md">
+          <div class="flex items-center gap-gutter-sm">
+            <span class="w-2.5 h-2.5 rotate-45 bg-muted-gold inline-block shrink-0" aria-hidden="true"></span>
+            <span class="font-headline text-title-lg tracking-wider uppercase text-warm-ivory" data-design-text-token="title-lg">The Aurelia Estates</span>
+          </div>
+          <p class="font-body text-body-sm text-ivory-muted text-pretty" data-design-text-token="body-sm">
+            Discover Spaces. Experience Exceptional Living. International residential real estate advisory across London, Zurich, and Milan.
+          </p>
+        </div>
+
+        <div class="flex flex-col gap-gutter-sm">
+          <h3 class="font-label text-label-md text-warm-ivory uppercase mb-gutter-xs" data-design-text-token="label-md">Portfolio</h3>
+          <a href="../properties/PropertiesPage.html" class="font-body text-body-sm text-ivory-muted hover:text-warm-ivory" data-design-text-token="body-sm">All Residences</a>
+          <a href="../properties/PropertiesPage.html" class="font-body text-body-sm text-ivory-muted hover:text-warm-ivory" data-design-text-token="body-sm">Architectural Villas</a>
+          <a href="../properties/PropertiesPage.html" class="font-body text-body-sm text-ivory-muted hover:text-warm-ivory" data-design-text-token="body-sm">Luxury Penthouses</a>
+          <a href="../property-details/PropertyDetailsPage.html" class="font-body text-body-sm text-ivory-muted hover:text-warm-ivory" data-design-text-token="body-sm">Featured: Villa Torno</a>
+        </div>
+
+        <div class="flex flex-col gap-gutter-sm">
+          <h3 class="font-label text-label-md text-warm-ivory uppercase mb-gutter-xs" data-design-text-token="label-md">Advisory</h3>
+          <a href="../about/AboutPage.html" class="font-body text-body-sm text-ivory-muted hover:text-warm-ivory" data-design-text-token="body-sm">About the Agency</a>
+          <a href="../services/ServicesPage.html" class="font-body text-body-sm text-ivory-muted hover:text-warm-ivory" data-design-text-token="body-sm">Private Services</a>
+          <a href="../services/ServicesPage.html" class="font-body text-body-sm text-ivory-muted hover:text-warm-ivory" data-design-text-token="body-sm">Investment Guidance</a>
+          <a href="../contact/ContactPage.html" class="font-body text-body-sm text-ivory-muted hover:text-warm-ivory" data-design-text-token="body-sm">Offices &amp; Contact</a>
+        </div>
+
+        <div class="flex flex-col gap-gutter-sm">
+          <h3 class="font-label text-label-md text-warm-ivory uppercase mb-gutter-xs" data-design-text-token="label-md">Private Desk</h3>
+          <p class="font-mono text-mono-md text-warm-ivory tabular-nums" data-design-text-token="mono-md">+44 20 7946 0821</p>
+          <p class="font-body text-body-sm text-ivory-muted" data-design-text-token="body-sm">concierge@aureliaestates.com</p>
+          <a href="../contact/ContactPage.html" class="inline-flex items-center gap-gutter-xs font-label text-label-md text-warm-ivory hover:text-ivory-muted mt-gutter-xs">
+            <span class="material-symbols-outlined text-muted-gold text-[18px]" aria-hidden="true">chat</span>
+            <span data-design-text-token="label-md">WhatsApp Private Line</span>
+          </a>
+        </div>
+      </div>
+      <div class="border-t border-muted-gold/20">
+        <div class="max-w-7xl mx-auto px-gutter-md md:px-gutter-xl py-gutter-lg flex flex-col sm:flex-row items-center justify-between gap-gutter-sm">
+          <span class="font-body text-body-sm text-ivory-muted" data-design-text-token="body-sm">© 2026 The Aurelia Estates. All rights reserved.</span>
+          <span class="font-body text-body-sm text-ivory-muted" data-design-text-token="body-sm">London · Zurich · Milan</span>
+        </div>
+      </div>
+    </footer>
+
+  </div>
+
+  <script>
+    const menuBtn = document.getElementById('mobile-menu-btn');
+    const mobileMenu = document.getElementById('mobile-menu');
+    if (menuBtn && mobileMenu) {
+      menuBtn.addEventListener('click', () => {
+        const isHidden = mobileMenu.classList.contains('hidden');
+        mobileMenu.classList.toggle('hidden');
+        menuBtn.setAttribute('aria-expanded', String(isHidden));
+      });
+    }
+  </script>
+
+
+</body></html>
